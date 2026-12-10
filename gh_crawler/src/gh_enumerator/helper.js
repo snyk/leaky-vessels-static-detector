@@ -17,7 +17,7 @@
 import os from "os";
 import fs from "fs";
 import path from "path";
-import minimatch from "minimatch";
+import { minimatch } from "minimatch";
 
 export async function downloadFile(octokit, repository, target, source) {
   const filepath = [repository.owner.login, repository.name, source].join("/");
