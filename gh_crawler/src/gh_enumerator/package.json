@@ -23,7 +23,10 @@
     "github-url-to-object": "^4.0.6",
     "is-glob": "^4.0.3",
     "js-yaml": "^4.1.0",
-    "minimatch": "^5.1.0"
+    "minimatch": "^11.0.8"
+  },
+  "overrides": {
+    "minimatch@<11.0.8": "11.0.8"
   },
   "release": {
     "branches": [
